@@ -1,0 +1,18 @@
+# Java Calculator
+
+## Description
+This project is a simple Java console application that performs basic arithmetic operations. It uses user input and a menu-driven approach to calculate Addition, Subtraction, Multiplication, and Division.
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Menu-driven program
+- User input using Scanner
+
+## Language
+Java
+
+## Author
+T.Nandhini 
